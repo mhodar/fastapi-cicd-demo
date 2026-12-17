@@ -22,3 +22,8 @@ def test_add():
     response = client.get("/add?a=10&b=20")
     assert response.status_code == 200
     assert response.json() == {"result": 30}
+
+def test_multiply():
+    response = client.get("/multiply?a=5&b=4")
+    assert response.status_code == 200
+    assert response.json() == {"result": 20}
