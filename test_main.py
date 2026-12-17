@@ -27,3 +27,7 @@ def test_multiply():
     response = client.get("/multiply?a=5&b=4")
     assert response.status_code == 200
     assert response.json() == {"result": 20}
+def test_square():
+    response = client.get("/square?number=6")
+    assert response.status_code == 200
+    assert response.json() == {"result": 36}

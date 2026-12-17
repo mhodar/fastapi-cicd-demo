@@ -17,3 +17,6 @@ def add_numbers(a: int, b: int):
 @app.get("/multiply")
 def multiply_numbers(a: int, b: int):
     return {"result": a * b}
+@app.get("/square")
+def square_number(number: int):
+    return {"result": number ** 2}
